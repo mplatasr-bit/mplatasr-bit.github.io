@@ -1,0 +1,240 @@
+/* Main website styling */
+
+body {
+    background-color: #638475;
+    background-image: url("./assets/background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #638475;
+    font-family: "Source Sans Pro", sans-serif;
+    margin: 0px;
+}
+
+/* Main container */
+
+.container {
+    width: 85%;
+    max-width: 950px;
+    margin: 40px auto;
+}
+
+/* Website introduction */
+
+.header {
+    background-color: #F6D0B1;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: "Libre Baskerville", serif;
+    font-size: 42px;
+    color: #638475;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #CE4760;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+h2 {
+    font-family: "Libre Baskerville", serif;
+    color: #638475;
+}
+
+h3 {
+    font-family: "Libre Baskerville", serif;
+    font-size: 20px;
+    color: #638475;
+    margin-top: 25px;
+}
+
+/* Quiz section */
+
+.quiz {
+    background-color: #F6D0B1;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 20px;
+    transition: 0.3s;
+}
+
+.answer {
+    background-color: #DDF093;
+    color: #638475;
+}
+
+.answer:hover {
+    background-color: #90E39A;
+}
+
+#showResult {
+    background-color: #638475;
+    color: white;
+    margin-top: 20px;
+    display: none;
+}
+
+#showResult:hover {
+    background-color: #CE4760;
+}
+
+#result {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 25px;
+    line-height: 1.6;
+}
+
+/* Photography challenge */
+
+.challenge {
+    background-color: #F6D0B1;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#challengeResult {
+    background-color: #DDF093;
+    color: #638475;
+    padding: 25px;
+    border-radius: 15px;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    margin: 25px 0px;
+    line-height: 1.6;
+}
+
+.challengeButtons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#generate {
+    background-color: #638475;
+    color: white;
+}
+
+#generate:hover {
+    background-color: #CE4760;
+}
+
+#complete {
+    background-color: #90E39A;
+    color: #638475;
+}
+
+#complete:hover {
+    background-color: #DDF093;
+}
+
+#completedMessage {
+    color: #CE4760;
+    font-weight: 700;
+}
+
+/* Footer */
+
+footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* Instagram link */
+
+.instagram {
+    color: #DDF093;
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.instagram:hover {
+    color: #CE4760;
+    text-decoration: underline;
+}
+/* Mobile design */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 92%;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    .header,
+    .quiz,
+    .challenge {
+        padding: 20px;
+    }
+
+    .answer {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .challengeButtons {
+        flex-direction: column;
+    }
+
+    .challengeButtons button {
+        width: 100%;
+    }
+
+    #showResult {
+        width: 100%;
+    }
+
+    #challengeResult {
+        font-size: 16px;
+    }
+
+    footer {
+        font-size: 11px;
+    }
+
+}
